@@ -24,13 +24,13 @@ fs.copyFile("demo.txt","backup_file.txt",(err,data)=>{
     }
 })
 
-// fs.unlink("visitor.txt",(err)=>{
-//     if(err){
-//         console.log(err);
-//     }else{
-//         console.log("deleted");
-//     }
-// })
+ fs.unlink("visitor.txt",(err)=>{
+     if(err){
+       console.log(err);
+     }else{
+         console.log("deleted");
+     }
+ })
 
 
 
